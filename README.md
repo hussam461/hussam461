@@ -69,13 +69,6 @@ Building web applications using frontend technologies, backend development, data
 Developing cross-platform applications using Flutter and Dart.
 
 </td>
-<td width="50%">
-
-### 🖨️ 3D Printing
-
-Exploring 3D printing, digital fabrication, 3D products, and technology-driven business ideas.
-
-</td>
 </tr>
 </table>
 
