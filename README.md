@@ -1,181 +1,134 @@
 <div align="center">
 
-# 👋 Hi, I'm Hussam Ahmed
+# Hussam Ahmed Alwan
 
-### ☁️ Cloud Computing · ⚙️ DevOps · 🌐 Networking · 💻 Full-Stack · 📱 Flutter 
+### Information Technology Student | Full-Stack Developer
 
-<p>
-  <img src="https://skillicons.dev/icons?i=aws,linux,docker,git,github,php,js,html,css,mysql,flutter,dart,python" />
-</p>
+Building web applications and exploring cloud technologies.
+
+📍 Taiz, Yemen
 
 </div>
 
 ---
 
-## 👨‍💻 About Me
+## 🚀 About Me
 
-I'm an **Information Technology student at Taiz University** with a strong interest in building practical technology solutions.
+I'm an **Information Technology student at Taiz University** with hands-on experience in full-stack web development and cloud technologies.
 
-My main areas of interest are **Cloud Computing, DevOps, Networking, Full-Stack Development, and Mobile Development**.
+I enjoy building practical applications, exploring modern technologies, and learning through real-world projects.
 
-I enjoy learning through hands-on projects, experimenting with new technologies, and turning ideas into working solutions.
+My current focus is on **Full-Stack Development**, with a growing interest in **Cloud Computing, DevOps, and Software Engineering**.
 
-I'm also interested in **3D Printing and digital fabrication**, combining software and technology to create practical products and services.
+## 🎯 What I Do
 
----
+| Area | Technologies & Focus |
+|---|---|
+| Frontend Development | React, Next.js, TypeScript, Tailwind CSS |
+| Backend Development | Node.js, Laravel, Supabase |
+| Databases | PostgreSQL, MySQL |
+| Cloud & DevOps | AWS, Linux, Docker, CI/CD |
+| Development Tools | Git, GitHub |
 
-## 🧠 What I'm Interested In
+## 🔭 Currently Building
 
-<table>
-<tr>
-<td width="50%">
+### 📚 ROFOF BOOK
+**Full-Stack E-Commerce Bookstore**
 
-### ☁️ Cloud Computing
+An Arabic-friendly online bookstore currently under development.
 
-Learning and building with cloud infrastructure, services, networking, and deployment.
+- Building a dynamic book catalog with categories and editorial collections.
+- Integrating Supabase and PostgreSQL.
+- Developing a responsive RTL interface.
 
-</td>
-<td width="50%">
+`Next.js` `React` `TypeScript` `Supabase` `PostgreSQL`
 
-### ⚙️ DevOps
+[Repository](https://github.com/hussam461/Rofof-book)
 
-Exploring automation, Linux, Git, containers, deployment, and modern development workflows.
+### 🖨️ Taiz 3D Printing
+**3D Printing Services Web Application**
 
-</td>
-</tr>
+A deployed web application for 3D printing services.
 
-<tr>
-<td width="50%">
+- Developed and deployed a full-stack web application.
+- Integrated Supabase for backend and database management.
+- Implemented secure admin authentication with role-based access control and MFA.
 
-### 🌐 Networking
+`Next.js` `React` `Supabase` `Upstash` `Vercel`
 
-Building practical knowledge in network architecture, routing, switching, IP addressing, and troubleshooting.
+[Live Website](https://taiz3dprinting.dev) · [Repository](https://github.com/hussam461/Taiz-3D-printing)
 
-</td>
-<td width="50%">
+## 🛠️ Tech Stack
 
-### 💻 Full-Stack Development
+### Languages
+<p>
+  <img src="https://skillicons.dev/icons?i=js,ts,python,php" />
+</p>
 
-Building web applications using frontend technologies, backend development, databases, and APIs.
+### Frontend
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,react,nextjs,tailwind" />
+</p>
 
-</td>
-</tr>
+### Backend & Databases
+<p>
+  <img src="https://skillicons.dev/icons?i=nodejs,laravel,postgres,mysql,supabase" />
+</p>
 
-<tr>
-<td width="50%">
-
-### 📱 Mobile Development
-
-Developing cross-platform applications using Flutter and Dart.
-
-</td>
-</tr>
-</table>
-
----
-
-# 🛠️ Technology Stack
-
-### ☁️ Cloud & DevOps
-
+### Cloud & DevOps
 <p>
   <img src="https://skillicons.dev/icons?i=aws,linux,docker,git,github" />
 </p>
 
-### 🌐 Networking
+## 📜 Certifications
 
-<p>
-  <img src="https://skillicons.dev/icons?i=cisco" />
-</p>
+- **AWS Cloud Technical Essentials** — Amazon Web Services (AWS), Coursera.
+- **Network Fundamentals** — Cisco Learning and Certifications, Coursera.
 
-<p>
-  <img src="https://img.shields.io/badge/TCP%2FIP-1572B6?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Routing%20%26%20Switching-0A66C2?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Cisco%20Packet%20Tracer-1BA0D7?style=for-the-badge" />
-</p>
+## 📚 Currently Learning
 
-### 💻 Web Development
+- Advanced Full-Stack Development
+- AWS and Cloud Infrastructure
+- Linux and Networking
+- Docker and CI/CD
+- Software Engineering Practices
 
-<p>
-  <img src="https://skillicons.dev/icons?i=html,css,js,php,mysql" />
-</p>
-
-### 📱 Mobile Development
-
-<p>
-  <img src="https://skillicons.dev/icons?i=flutter,dart" />
-</p>
-
-### 🐍 Programming
-
-<p>
-  <img src="https://skillicons.dev/icons?i=python,java" />
-</p>
-
-
-
-
-
-
-
-
-# 📚 Currently Learning
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Cloud_Computing-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white" />
-  <img src="https://img.shields.io/badge/DevOps-0A0A0A?style=for-the-badge&logo=devops&logoColor=white" />
-  <img src="https://img.shields.io/badge/Networking-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white" />
-  <img src="https://img.shields.io/badge/Full--Stack-6C63FF?style=for-the-badge" />
-</p>
-
----
-
-# 📊 GitHub Statistics
+## 📊 GitHub Statistics
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=hussam461&show_icons=true&hide_border=true&theme=transparent" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=hussam461&show_icons=true&hide_border=true&theme=transparent" />
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=hussam461&layout=compact&hide_border=true&theme=transparent" />
-
-</div>
-
----
-
-# 🔥 Contribution Streak
-
-<div align="center">
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hussam461&layout=compact&hide_border=true&theme=transparent" />
 
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=hussam461&hide_border=true&theme=transparent" />
 
 </div>
 
----
+## 🎯 Career Goal
 
-# 🎯 Career Direction
+My goal is to grow as a software engineer by building reliable applications, strengthening my problem-solving skills, and gaining practical experience in professional development environments.
 
-I'm building my technical path around the intersection of:
+I'm always open to learning opportunities, collaboration, and meaningful projects.
 
-**Cloud Computing + DevOps + Networking + Software Development**
-
-My goal is to develop the ability to design, build, deploy, and maintain reliable technology solutions — from applications and APIs to cloud infrastructure and networks.
-
----
-
-# 📫 Connect With Me
+## 🌐 Let's Connect
 
 <div align="center">
 
+<a href="https://linkedin.com/in/hussam7">
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" />
+</a>
+<a href="mailto:almaqramihossam@gmail.com">
+  <img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
 <a href="https://github.com/hussam461">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github" />
 </a>
 
 </div>
 
----
-
 <div align="center">
 
-### ⭐ Thanks for visiting my profile!
+⭐ Thanks for visiting my profile!
 
 </div>
