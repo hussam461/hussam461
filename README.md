@@ -119,49 +119,12 @@ Exploring 3D printing, digital fabrication, 3D products, and technology-driven b
   <img src="https://skillicons.dev/icons?i=python,java" />
 </p>
 
----
 
-# 🚀 Featured Projects
 
-<div align="center">
 
-### 🛒 E-Commerce Platform
 
-**Full-Stack Web Application**
 
-Built with:
 
-`PHP` · `MySQL` · `HTML` · `CSS` · `JavaScript`
-
-An e-commerce platform focused on product management, customers, orders, and online shopping workflows.
-
----
-
-### 📱 Flutter Application
-
-**Cross-Platform Mobile Application**
-
-Built with:
-
-`Flutter` · `Dart`
-
-A mobile application developed as a practical project to explore cross-platform application development.
-
----
-
-### 🖨️ Taiz Printer
-
-**3D Printing & E-Commerce Project**
-
-A technology-driven project combining:
-
-`3D Printing` · `E-Commerce` · `Web Development`
-
-Focused on providing 3D-printed products and building a digital platform around 3D printing services.
-
-</div>
-
----
 
 # 📚 Currently Learning
 
